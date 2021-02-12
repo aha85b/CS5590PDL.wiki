@@ -7,5 +7,4 @@ In this part, I learned taking an input from user then save to an instance. Also
 [https://github.com/aha85b/CS5590PDL/blob/main/ICP1/screenshot/calc.png?raw=true]
 
 In this last part, I used replacing function to replace the word from "python" to "pythons". 
-
-[https://github.com/aha85b/CS5590PDL/blob/main/ICP1/screenshot/replace.png?raw=true]
+![](https://github.com/aha85b/CS5590PDL/blob/main/ICP1/screenshot/replace.png?raw=true)
