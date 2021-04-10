@@ -1,0 +1,3 @@
+Video Link: 
+
+in this ICP, it has three main tasks, as the first one is using the code provided, there are three mistake which stop the code to get run successfully; find those mistakes and explain why they need to be corrected to be able to get the code run. The first mistake appeared is that the input_dim variable is not initialised, input dim is the size of the vocabulary in the text data so in the provided code, when running the program it detects this issue. In this case, this is first mistake found. 
