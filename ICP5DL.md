@@ -1,3 +1,19 @@
-This is ICP5DL
+Video Link: 
 
-![](https://github.com/aha85b/CS5590PDL/blob/main/ICP5DL/screenshot/ICP12DLTASK1.pdf)
+ICP12 DL
+
+Task 1 is Saving the model and use the saved model to predict on new text data (ex, “A lot of good things are happening. We are respected again throughout the world, and that's a great thing.@realDonaldTrump”)
+
+![](https://github.com/aha85b/CS5590PDL/blob/main/ICP5DL/screenshot/ICP12DLTASK11024_1.jpg)
+![](https://github.com/aha85b/CS5590PDL/blob/main/ICP5DL/screenshot/ICP12DLTASK11024_2.jpg)
+![](https://github.com/aha85b/CS5590PDL/blob/main/ICP5DL/screenshot/ICP12DLTASK11024_3.jpg)
+
+Task 2 Apply GridSearchCV on the source code provided in the class
+
+![](https://github.com/aha85b/CS5590PDL/blob/main/ICP5DL/screenshot/ICP12DLTASK2.ipynb%20-%20Colaboratory-page-001.jpg)
+![](https://github.com/aha85b/CS5590PDL/blob/main/ICP5DL/screenshot/ICP12DLTASK2.ipynb%20-%20Colaboratory-page-002.jpg)
+
+Task 3 Apply the code on spam data set available in the source code (text classification on the spam.csv data set)
+
+![](https://github.com/aha85b/CS5590PDL/blob/main/ICP5DL/screenshot/ICP12DLTASK3.ipynb%20-%20Colaboratory-page-001.jpg)
+![](https://github.com/aha85b/CS5590PDL/blob/main/ICP5DL/screenshot/ICP12DLTASK3.ipynb%20-%20Colaboratory-page-002.jpg)
