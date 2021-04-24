@@ -1,4 +1,4 @@
-Video Link: 
+Video Link: https://youtu.be/xalzkdAtR_0
 
 ICP12 DL
 
