@@ -1,4 +1,4 @@
-Video Link: 
+Video Link: https://youtu.be/ypIQDc4fc3o
 
 ICP13 - Autoencoders 
 
